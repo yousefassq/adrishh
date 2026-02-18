@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For ADRISH ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a0026, #3d005c, #ff008c);
+    background-size: 400% 400%;
+    animation: galaxy 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+@keyframes galaxy {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    text-align: center;
+}
+
+.heart {
+    position: relative;
+    width: 200px;
+    height: 180px;
+    background: #ff0033;
+    transform: rotate(-45deg);
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+    margin: auto;
+}
+
+.heart:before,
+.heart:after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 180px;
+    background: #ff0033;
+    border-radius: 50%;
+}
+
+.heart:before {
+    top: -100px;
+    left: 0;
+}
+
+.heart:after {
+    left: 100px;
+    top: 0;
+}
+
+.heart-text {
+    position: absolute;
+    top: 60px;
+    left: 50px;
+    transform: rotate(45deg);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+@keyframes pulse {
+    0% { transform: rotate(-45deg) scale(1); }
+    50% { transform: rotate(-45deg) scale(1.1); }
+    100% { transform: rotate(-45deg) scale(1); }
+}
+
+.message-box {
+    display: none;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(255,0,150,0.4);
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity:0; transform:scale(0.9);}
+    to {opacity:1; transform:scale(1);}
+}
+
+h2 {
+    color: #ff66cc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="start">
+    <div class="heart" onclick="openMessage()">
+        <div class="heart-text">ADRISH</div>
+    </div>
+</div>
+
+<div class="message-box" id="message">
+    <h2>Hey ADRISH ❤️</h2>
+    <p>
+    okay so I just wanted to talk to you normally… no poetry, no dramatic stuff.
+    </p>
+
+    <p>
+    You’re actually so beautiful it’s crazy.
+    Not just how you look… but the way you exist.
+    The way you talk. The way you react. The way you care.
+    </p>
+
+    <p>
+    You don’t even try and you still stand out.
+    And that’s what makes you different.
+    </p>
+
+    <p>
+    I’m not with you for a phase.
+    I’m not here temporarily.
+    I’m here because I genuinely choose you.
+    </p>
+
+    <p>
+    Ramadan is coming…
+    and honestly I’m happy you’re with me during this time.
+    I’ll pray for you.
+    I’ll wish the best for you.
+    I’ll ask that your life becomes easier and brighter.
+    </p>
+
+    <p>
+    I’m not planning to leave.
+    I’m not planning to disappear.
+    You matter to me more than you think.
+    </p>
+
+    <p>
+    And no matter what happens between us,
+    I’m not walking away easily.
+    </p>
+
+    <p>
+    You’re my person.
+    And I’m staying ❤️
+    </p>
+</div>
+
+<script>
+function openMessage() {
+    document.getElementById("start").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
